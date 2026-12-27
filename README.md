@@ -16,7 +16,6 @@
 ### Building AI systems that are private and secure by design
 ### Exploring the full spectrum — Offensive | Defensive | Forensics | AI Security
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Masters+in+Cybersecurity+%40+RMIT;Building+Nyx%2C+a+private+AI+assistant;Pinned+TLS+%C2%B7+HKDF+%C2%B7+AES-256-GCM;Your+data+stays+on+your+machine.;Break+it+to+understand+it.+Then+fix+it.)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya_Parekh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-parekh-4296621a5/)
 [![Nyx](https://img.shields.io/badge/Featured-Nyx-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Akparekh01/nyx)
