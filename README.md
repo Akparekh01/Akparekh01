@@ -1,4 +1,4 @@
-[profile-README.md](https://github.com/user-attachments/files/36883436/profile-README.md)
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=120&section=header" width="100%"/>
 
 <div align="center">
